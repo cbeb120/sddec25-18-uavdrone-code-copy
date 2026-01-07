@@ -1,0 +1,47 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".venv", ".venv", "{762FB55A-D534-FBA3-4F64-743CBAF8F9AD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{36C42C7B-40BA-AB82-E2DA-C99A74D3B3DE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "python3.11", "python3.11", "{4CB6C5DB-BF81-0FA9-97B9-893C4894ACCA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "site-packages", "site-packages", "{C0FF6D92-E6F0-DABE-4A23-81DAAA6F54B5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "pymavlink", "pymavlink", "{921F131E-B2D1-5D6B-FCA9-D0E7D4D4BEEA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "generator", "generator", "{88C38994-A373-8BF1-9E3C-4398B1E2B421}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CS", "CS", "{68B0BFAD-8E73-34A9-17DC-C5D5C5D579A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MAVLink", ".venv\lib\python3.11\site-packages\pymavlink\generator\CS\MAVLink.csproj", "{47EF8682-C7C0-30A7-FBF6-A8942FEE5A6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47EF8682-C7C0-30A7-FBF6-A8942FEE5A6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47EF8682-C7C0-30A7-FBF6-A8942FEE5A6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47EF8682-C7C0-30A7-FBF6-A8942FEE5A6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47EF8682-C7C0-30A7-FBF6-A8942FEE5A6D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{36C42C7B-40BA-AB82-E2DA-C99A74D3B3DE} = {762FB55A-D534-FBA3-4F64-743CBAF8F9AD}
+		{4CB6C5DB-BF81-0FA9-97B9-893C4894ACCA} = {36C42C7B-40BA-AB82-E2DA-C99A74D3B3DE}
+		{C0FF6D92-E6F0-DABE-4A23-81DAAA6F54B5} = {4CB6C5DB-BF81-0FA9-97B9-893C4894ACCA}
+		{921F131E-B2D1-5D6B-FCA9-D0E7D4D4BEEA} = {C0FF6D92-E6F0-DABE-4A23-81DAAA6F54B5}
+		{88C38994-A373-8BF1-9E3C-4398B1E2B421} = {921F131E-B2D1-5D6B-FCA9-D0E7D4D4BEEA}
+		{68B0BFAD-8E73-34A9-17DC-C5D5C5D579A3} = {88C38994-A373-8BF1-9E3C-4398B1E2B421}
+		{47EF8682-C7C0-30A7-FBF6-A8942FEE5A6D} = {68B0BFAD-8E73-34A9-17DC-C5D5C5D579A3}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3C437B9-46BE-4B5A-BC1D-AA8956F4AD31}
+	EndGlobalSection
+EndGlobal
